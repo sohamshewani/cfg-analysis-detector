@@ -1,0 +1,9 @@
+#include <iostream>
+#include "cfg_analysis.h"
+
+int main() {
+    // Example usage
+    auto analysis = CfgAnalysis::analyze();
+    std::cout << "Analysis result: " << analysis << std::endl;
+    return 0;
+}
